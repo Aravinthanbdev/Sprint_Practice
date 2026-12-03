@@ -21,5 +21,9 @@ public class ApiPractice {
     public String KavyaVankayalapati(){
         return "<h2> Hi, I'm Kavya Vankayalapati Working as Java Intern in Capgemini.</h2>";
     }
+    @GetMapping("/altamash")
+    public String altamash(){
+        return "<h2> Hi, I'm Altamash Working as Java Intern in Capgemini.</h2>";
+    }
 
 }

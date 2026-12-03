@@ -11,4 +11,10 @@ public class ApiPractice {
         return  "<h1>Hello, This is Srishti !!!</h1>";
     }
 
+
+    @GetMapping("/sonali")
+    public  String sonali(){
+        return  "<h1>Hello, This is Sonali !!!</h1>";
+    }
+
 }
